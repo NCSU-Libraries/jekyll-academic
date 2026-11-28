@@ -1,0 +1,34 @@
+/*-- scss:defaults --*/
+$primary: #233d56;
+$body-bg: #ffffff;
+$body-color: #263545;
+$link-color: #245c83;
+$navbar-bg: #f5f7fa;
+$navbar-fg: #233d56;
+$font-family-sans-serif: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+$font-size-base: 1.05rem;
+$headings-font-weight: 650;
+/*-- scss:rules --*/
+main.content { max-width: 930px; margin-inline: auto; }
+.navbar { border-bottom: 1px solid #dfe5ec; }
+h1, h2, h3 { letter-spacing: -.025em; color: #233d56; }
+h2 { margin-top: 2rem; }
+.hero { display: grid; grid-template-columns: minmax(0, 1fr) 190px; gap: 2.5rem; align-items: start; padding: 2rem 0 1.5rem; }
+.hero img { width: 100%; border-radius: 12px; }
+.eyebrow { text-transform: uppercase; letter-spacing: .12em; font-size: .73rem; font-weight: 650; color: #52677b; }
+.hero h1 { font-size: clamp(2rem, 5vw, 3.2rem); margin: .4rem 0; }
+.tagline { font-size: 1.2rem; color: #52677b; }
+.expertise { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.topic { border: 1px solid #dfe5ec; border-radius: 8px; padding: 1.1rem; background: #f8fafc; }
+.topic p:last-child { margin-bottom: 0; }
+@media (max-width: 650px) { .hero {grid-template-columns: 1fr; gap: 1rem;} .hero img {max-width: 150px;} .expertise {grid-template-columns: 1fr;} }
+
+.profile-photo {
+  width: 160px;
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin-left: auto;
+  margin-right: 0;
+  border-radius: 6px;
+}

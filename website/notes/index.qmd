@@ -1,0 +1,5 @@
+---
+title: Technical notes
+---
+
+A space for future articles on applied mathematics, computational statistics and quantitative finance.

@@ -1,0 +1,65 @@
+---
+title: "Konstantinos Kaloudis, PhD"
+pagetitle: "Konstantinos Kaloudis | Risk Management"
+title-block-banner: false
+title-block-style: none
+---
+
+::: {.tagline}
+Quant | Risk Manager
+:::
+
+## About me
+
+:::: {.columns}
+
+::: {.column width="75%"}
+
+I am a quantitative risk consultant at 
+[Qfin Ltd](https://www.qfin.co/), specialising in financial risk model development
+ and validation across first and second lines of defence (1LoD and 2LoD) at leading investment banks. 
+
+My academic background spans Bayesian inference, statistical learning 
+and nonlinear dynamics, with research and teaching experience in 
+Greece, Italy and Kazakhstan.
+
+:::
+
+::: {.column width="25%"}
+
+![](images/kk_prof.jpg){.profile-photo}
+
+:::
+
+::::
+
+## Areas of interest
+
+::: {.expertise}
+::: {.topic}
+**Quantitative finance**
+
+Financial risk modelling, market and counterparty credit risk, model validation.
+:::
+::: {.topic}
+**Computational statistics**
+
+Bayesian (nonparametric) inference, Statistical Mechanics and Monte Carlo methods.
+:::
+::: {.topic}
+**Nonlinear dynamics**
+
+Deterministic and Random dynamical systems, nonlinear time series analysis.
+:::
+::: {.topic}
+**Statistical machine learning**
+
+Statistical learning and scientific computing.
+:::
+:::
+
+## Academic background
+
+I hold a PhD and an MSc from the University of the Aegean and a BSc in Mathematics from the University of Ioannina. My doctoral research focused on Bayesian methods for nonlinear dynamical systems.
+
+[Explore my research and publications](research/index.qmd).

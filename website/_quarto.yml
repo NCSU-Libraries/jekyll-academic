@@ -1,0 +1,34 @@
+project:
+  type: website
+  output-dir: _site
+website:
+  title: "Konstantinos Kaloudis"
+  site-url: https://kkaloudis.github.io
+  description: "Applied mathematics, computational statistics and quantitative risk."
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: experience/index.qmd
+        text: Experience
+      - href: research/index.qmd
+        text: Research
+      - href: projects/index.qmd
+        text: Projects
+    right:
+      - icon: github
+        href: https://github.com/kkaloudis
+        aria-label: GitHub
+      - icon: linkedin
+        href: https://www.linkedin.com/in/konstantinos-kaloudis-359007a8/
+        aria-label: LinkedIn
+  page-footer:
+    left: "© Konstantinos Kaloudis"
+    right: "Built with Quarto"
+format:
+  html:
+    theme: [cosmo, styles.scss]
+    toc: false
+    lang: en
+execute:
+  enabled: false

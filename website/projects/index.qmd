@@ -1,0 +1,10 @@
+---
+title: "Projects"
+---
+
+- [GitHub repositories](https://github.com/kkaloudis) — 
+  Scientific computing, statistical methodology, numerical algorithms 
+  and research-related code.
+
+- [Computational Statistics — MSc Course](https://github.com/kkaloudis/kkaloudis.github.io/tree/master/website/projects/computational-statistics) — 
+  Presentations, computational examples and exercises from my MSc course in Computational Statistics.

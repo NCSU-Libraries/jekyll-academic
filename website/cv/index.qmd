@@ -1,0 +1,15 @@
+---
+title: Curriculum vitae
+---
+
+## Education
+
+- **PhD**, University of the Aegean. Thesis: Bayesian Methods and Estimation of Nonlinear Dynamical Systems. Supervisor: Prof. Spyridon J. Hatjispyros.
+- **MSc in Statistics and Data Analysis**, University of the Aegean.
+- **BSc in Mathematics**, University of Ioannina.
+
+## Career and research
+
+See [Experience](../experience/index.qmd) and [Research](../research/index.qmd).
+
+[LinkedIn](https://www.linkedin.com/in/konstantinos-kaloudis-359007a8/)
